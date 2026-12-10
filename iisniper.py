@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 NemesIIS - CVE-2026-142748 Pre-Auth RCE in Microsoft IIS + ASP.NET Framework
-mitsec / @ynsmroztas
+mitsec / @nguyenvanchan
 """
 
 import argparse
